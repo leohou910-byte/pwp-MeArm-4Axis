@@ -5,9 +5,9 @@
 
 一個 MeArm 四軸機械手臂的製作流程紀錄 GitHub 倉庫
 
-## 📄 完整專題報告
+## 完整專題報告
 
-👉 **[閱讀完整專題報告（final-mearm-project.md）](final-mearm-project.md)**  
+---> **[閱讀完整專題報告（final-mearm-project.md）](final-mearm-project.md)**  
 >包含專題動機與目標、四連桿機構與元件規格、機構/電路/程式實作、測試問題排除與檢討展望。
 
 ## 專案簡介
