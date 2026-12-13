@@ -22,7 +22,7 @@ MeArm 可結合 Arduino 與搖桿控制，並透過成本較低的 3D 列印製�
 
 ### 四連桿原理
 
-<img src="images/linkage 4-axis motion simulation.png" width="500">
+<img src="images/linkage_4-axis_motion_simulation.png" width="500">
 
 四連桿機構只需搭配少量 3D 列印零件與伺服馬達，就能有靈活的活動範圍與夾取功能。透過平行四邊形連桿結構，手臂在擺動時能維持較穩定的姿態，並簡化各關節間的運動控制邏輯。
 
@@ -56,7 +56,7 @@ MeArm 可結合 Arduino 與搖桿控制，並透過成本較低的 3D 列印製�
 
 #### Wokwi 模擬配線圖
 
-<img src="images/wokwi me-arm.png" width="500">
+<img src="images/wokwi_me-arm.png" width="500">
 
 ### 程式邏輯與程式碼
 
