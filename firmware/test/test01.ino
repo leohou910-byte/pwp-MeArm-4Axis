@@ -77,8 +77,8 @@ void loop() {
     ang3 = analogRead(VR_PIN3);
     ang4 = analogRead(VR_PIN4);
 
-    servoo(myservo1, val1, ang1, 44, 165, false);
-    servoo(myservo2, val2, ang2, 30, 165, false);
+    servoo(myservo1, val1, ang1, 44, 165, true);
+    servoo(myservo2, val2, ang2, 30, 165, true);
     servoo(myservo3, val3, ang3, 20, 165, false);
     servoo(myservo4, val4, ang4, 75, 145, false);
 
