@@ -22,7 +22,7 @@
 
 ---
 
-### 組裝結果
+### 組裝成品
 <img src="images/operation/20261124_094605.jpg" width="500">
 
 ---
