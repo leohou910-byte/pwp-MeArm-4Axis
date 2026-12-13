@@ -1,4 +1,5 @@
 # pwp-MeArm-4Axis
+一個 MeArm 四軸機械手臂製作的 github 倉庫
 
 > [!WARNING]
 > 此專案正在進行中，資料可能有不完整部分。
