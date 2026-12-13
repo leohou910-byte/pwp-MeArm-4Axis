@@ -3,7 +3,7 @@
 [![完整專題報告](https://img.shields.io/badge/📄_專題報告-final--mearm--project.md-blue?style=for-the-badge)](final-mearm-project.md) [![License: MIT](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](LICENSE)
 ![Arduino](https://img.shields.io/badge/Arduino-UNO_R3-00979D?style=flat-square&logo=arduino&logoColor=white) ![3D Printing](https://img.shields.io/badge/3D_Print-PLA-orange?style=flat-square)
 
-一個 MeArm 四軸機械手臂製作的 GitHub 倉庫
+一個 MeArm 四軸機械手臂的製作流程紀錄 GitHub 倉庫
 
 ## 📄 完整專題報告
 
