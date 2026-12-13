@@ -1,7 +1,7 @@
 # pwp-MeArm-4Axis
 
-[![完整專題報告](https://img.shields.io/badge/📄_專題報告-final--mearm--project.md-blue?style=for-the-badge)](final-mearm-project.md) 
-[![License: MIT](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](LICENSE)
+[![完整專題報告](https://img.shields.io/badge/📄_專題報告-final--mearm--project.md-blue?style=for-the-badge)](final-mearm-project.md) [![License: MIT](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](LICENSE)
+![Arduino](https://img.shields.io/badge/Arduino-UNO_R3-00979D?style=flat-square&logo=arduino&logoColor=white) ![3D Printing](https://img.shields.io/badge/3D_Print-PLA-orange?style=flat-square)
 
 一個 MeArm 四軸機械手臂製作的 GitHub 倉庫
 
@@ -41,7 +41,7 @@
 ## 開發團隊與分工
 | 職責分工 | 工作內容 | 負責人 |
 | --- | --- | --- |
-| 專案經理 (PM) | 負責專案時程控管、GitHub Repository 維護與 README 撰寫 | leohou910-byte (12) |
+| 專案經理 (PM) | 負責專案時程控管、GitHub Repository 維護與 README 撰寫 | pwp-LeoHou_Monkey (12) |
 | 機構工程師 | 負責 Onshape CAD 建模、機構干涉檢查、雷切與 3D 列印製作 | 5, 9 |
 | 電路與韌體工程師 | 負責 Arduino 電路接線、麵包板搭設與搖桿/伺服馬達驅動程式撰寫 | 5, 9 |
 | AI 與控制邏輯工程師 | 負責 AI Prompt 提問紀錄、控制邏輯優化與故障診斷分析 |  |
