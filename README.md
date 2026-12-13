@@ -1,8 +1,7 @@
 # pwp-MeArm-4Axis
 一個 MeArm 四軸機械手臂製作的 github 倉庫
 
-> [!WARNING]
-> 此專案正在進行中，資料可能有不完整部分。
+**專案完整報告:**[final-mearm-project.md](final-mearm-project.md)
 
 ## 專案簡介
 本專案為高三工程專題，透過工程設計流程 (EDP) 開發一台結合 Arduino 控制與數位製造的 MeArm 四軸機械手臂。
