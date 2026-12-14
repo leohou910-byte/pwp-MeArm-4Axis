@@ -73,7 +73,7 @@ MeArm 程式使用 `<Servo.h>` 控制四顆伺服馬達，初始化時將各關�
 
 [Arduino 程式碼](firmware/test/test01.ino)
 
-```c++
+```cpp
 #include <Servo.h>
 Servo myservo1, myservo2, myservo3, myservo4;
 
